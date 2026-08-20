@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="left">
+  <img align="left" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=2232&api_domain=hackatime.hackclub.com&theme=github_dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats"/>
 
-<!--
-**Kaplin86/kaplin86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h3 align="left">-- Me --</h3>
 
-Here are some ideas to get you started:
+  <p>
+    im kaplin86 and i love game design!
+    and i love programming
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>
+    My particular expertise is Godot, but I do have experience with various languages. 
+    I am also working towards learning more game design theory.
+  </p>
+</div>
+
+<br clear="center">
+
+<div align="center">
+
+<h3>Languages I use:</h3>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" width="55" alt="GDScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="55" alt="Lua"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="55" alt="Java"/>
+</p>
